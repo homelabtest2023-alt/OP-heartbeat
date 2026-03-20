@@ -1,0 +1,17 @@
+﻿syslog_target: 127.0.0.1:514
+protocol: udp
+format: rfc5424
+reload_seconds: 5
+heartbeat:
+    interval_seconds: 10
+    jitter_percent: 0
+    message_content: '[HEARTBEAT] Device={hostname}, IP={ip}, Timestamp={timestamp}, Status=Active'
+    facility: 1
+    severity: 6
+    app_name: op-heartbeat
+runtime:
+    send_on_start: true
+    include_local_ip: true
+    hostname_override: ""
+    connect_timeout_seconds: 3
+

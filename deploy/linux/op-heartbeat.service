@@ -1,0 +1,16 @@
+[Unit]
+Description=OP Heartbeat Syslog Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/op-heartbeat
+ExecStart=/opt/op-heartbeat/op-heartbeat -config /opt/op-heartbeat/config.yaml
+Restart=always
+RestartSec=5
+User=root
+Group=root
+
+[Install]
+WantedBy=multi-user.target

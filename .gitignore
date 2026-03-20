@@ -1,0 +1,6 @@
+/bin/
+*.log
+.gocache/
+.gomodcache/
+tmp-1s-config.yaml
+release/packages/
